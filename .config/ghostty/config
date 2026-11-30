@@ -11,6 +11,5 @@ theme = Afterglow
 term = xterm-256color
 cursor-style = block
 # background-opacity = 1.0
-<<<<<<< HEAD
 # command = tmux 
 

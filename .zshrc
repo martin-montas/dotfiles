@@ -17,14 +17,12 @@ export SDL_VIDEODRIVER=wayland
 export LS_COLORS="di=94"
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 # ZSH_THEME="rixius"
-<<<<<<< HEAD
 ZSH_THEME="dallas"
 
 
 plugins=(git systemd ufw ansible)
 
 source $ZSH/oh-my-zsh.sh
-=======
 ZSH_THEME="afowler"
 
 
@@ -32,7 +30,6 @@ plugins=(git systemd ufw ansible zoxide)
 
 source $ZSH/oh-my-zsh.sh
 source ~/.dotbare/dotbare.plugin.zsh
->>>>>>> d1d200b (commit almost 2027)
 # Initialize zoxide for Zsh
 eval "$(zoxide init zsh)"
 # User configuration
@@ -50,11 +47,8 @@ alias vim='nvim'
 alias v='nvim'
 alias vi='nvim'
 alias ts='tailscale'
-<<<<<<< HEAD
 alias code='zed'
-=======
 alias tm='tmux'
->>>>>>> d1d200b (commit almost 2027)
 
 alias ts='tailscale'
 alias ll='eza --icons -l'    # long list
@@ -81,15 +75,12 @@ bindkey -v
 # export LS_COLORS="di=38;2;135;206;250"
 bindkey '^[' vi-cmd-mode
 export DOTBARE_DIR="$HOME/.dotfiles.git"
-<<<<<<< HEAD
 export DOTBARE_TREE="$HOME"
-=======
 export DOTBARE_DIR="$HOME/.cfg"
 export DOTBARE_TREE="$HOME"
 export DOTBARE_DIR="$HOME/.cfg"
 export DOTBARE_TREE="$HOME"
 source ~/.dotbare/dotbare.plugin.zsh
->>>>>>> d1d200b (commit almost 2027)
 alias dotbare='git --git-dir=$DOTBARE_DIR --work-tree=$DOTBARE_TREE'
 
 bindkey -v
@@ -98,11 +89,7 @@ bindkey -v
 bindkey -M viins '^[[91;5u' vi-cmd-mode
 bindkey -M vicmd '^[[91;5u' vi-cmd-mode
 alias db="dotbare"
-<<<<<<< HEAD
 eval "$(starship init zsh)"
-=======
->>>>>>> d1d200b (commit almost 2027)
-
 [ -f "/home/william/.ghcup/env" ] && . "/home/william/.ghcup/env" # ghcup-env
 # fastfetch
 export PATH="$HOME/bin:$PATH"

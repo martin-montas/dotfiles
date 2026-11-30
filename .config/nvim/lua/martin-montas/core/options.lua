@@ -48,11 +48,8 @@ o.backup = false
 o.writebackup = false
 o.undofile = true
 o.swapfile = false
-<<<<<<< HEAD
 
-=======
 -- vim.opt.loadplugins = false
->>>>>>> d1d200b (commit almost 2027)
 o.history = 50
 g.netrw_banner = 0
 g.netrw_liststyle = 0
@@ -84,14 +81,11 @@ vim.api.nvim_create_autocmd("FileType", {
         ]])
     end,
 })
-<<<<<<< HEAD
 vim.api.nvim_create_autocmd('FileType', {
     pattern = { 'go' ,'python', 'lua', 'bash', "c","cpp", "zig" },
     callback = function() vim.treesitter.start() end,
 })
-=======
 
->>>>>>> d1d200b (commit almost 2027)
 
 vim.opt.hlsearch = true
 -- vim.api.nvim_command("hi Normal guifg=#939393")
