@@ -39,10 +39,6 @@ eval "$(zoxide init zsh)"
 export XDG_RUNTIME_DIR="/run/user/$(id -u)"
 export DBUS_SESSION_BUS_ADDRESS="unix:path=${XDG_RUNTIME_DIR}/bus"
 
-bindkey "^M" accept-line
-bindkey "^J" accept-line
-
-
 alias vim='nvim'
 alias v='nvim'
 alias vi='nvim'
@@ -71,7 +67,6 @@ export XDG_CURRENT_DESKTOP=sway
 XDG_SESSION_TYPE=wayland
 #eval "$(oh-my-posh init zsh)"
 #eval "$(oh-my-posh init zsh --config ~/.cache/oh-my-posh/themes/cinnamon.omp.json)"
-bindkey -v
 # export LS_COLORS="di=38;2;135;206;250"
 bindkey '^[' vi-cmd-mode
 export DOTBARE_DIR="$HOME/.dotfiles.git"
