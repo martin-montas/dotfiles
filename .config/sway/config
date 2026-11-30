@@ -233,8 +233,14 @@ client.focused          #285577 #285577 #ffffff #2e3436 #285577
 output * bg /home/william/personal/red-mountain.jpg fill
 default_border pixel 0
 exec_always --no-startup-id dbus-launch --sh-syntax
+<<<<<<< HEAD
 exec  /usr/bin/mozillavpn
 
 exec_always mako
+=======
+
+exec_always mako
+exec flatpak run org.mozilla.vpn
+>>>>>>> d1d200b (commit almost 2027)
 
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP SWAY
