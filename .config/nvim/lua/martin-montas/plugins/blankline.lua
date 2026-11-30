@@ -8,6 +8,7 @@ return {
         scope = {
             enabled = true,
             char = "│",
+
         },
     },
 }
