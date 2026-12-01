@@ -6,7 +6,7 @@ font-style = Regular
 
 # ghostty +list-themes to change theme
 # theme = Monospace Dark
-theme = Afterglow
+theme = Hipster Green
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block

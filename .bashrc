@@ -59,6 +59,13 @@ export DOTBARE_TREE="$HOME"
 export DOTBARE_DIR="$HOME/.cfg"
 export DOTBARE_TREE="$HOME"
 eval "$(zoxide init bash)"
+
+# Bash completion
+if [[ -r /usr/share/bash-completion/bash_completion ]]; then
+    source /usr/share/bash-completion/bash_completion
+fi
+
+
 alias dotbare='git --git-dir=$DOTBARE_DIR --work-tree=$DOTBARE_TREE'
 # Ctrl+[ in Ghostty: switch to Vim command mode
 alias db="dotbare"
