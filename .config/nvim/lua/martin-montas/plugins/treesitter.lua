@@ -8,7 +8,7 @@ return {
     config = function()
         require("nvim-treesitter").setup({
             ensure_installed = { "go", "lua" ,"python", "bash", "cpp", "zig","c"},
-            highlight = { enable = true, 
+            highlight = { enable = false, 
             additional_vim_regex_highlighting = false,
         },
         vim.api.nvim_create_autocmd("FileType", {
@@ -23,6 +23,6 @@ return {
                 end
             end,
         })
-    })
+        })
 end,
 }

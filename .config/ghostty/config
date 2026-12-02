@@ -5,8 +5,7 @@ font-size = 13
 font-style = Regular
 
 # ghostty +list-themes to change theme
-# theme = Monospace Dark
-theme = Black Metal (Dark Funeral)
+theme = CGA
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block

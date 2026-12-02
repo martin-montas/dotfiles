@@ -5,7 +5,8 @@ return {
     priority = 1000,
     -- you can set set configuration options here
     config = function()
-        vim.cmd.colorscheme('pablo')
-        -- vim.api.nvim_command("hi Comment guifg=#664433")
+        vim.cmd.colorscheme('sorbet')
+        --vim.api.nvim_command("hi Comment guifg=#664433")
+        --vim.api.nvim_command("hi Normal ctermbg=black ctermfg=gray")
     end
 }
