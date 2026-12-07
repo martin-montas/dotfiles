@@ -23,7 +23,7 @@ ZSH_THEME="dallas"
 plugins=(git systemd ufw ansible)
 
 source $ZSH/oh-my-zsh.sh
-ZSH_THEME="afowler"
+#ZSH_THEME="afowler"
 
 
 plugins=(git systemd ufw ansible zoxide)
@@ -62,7 +62,7 @@ alias db='dotbare'
 paste_from_clipboard() { LBUFFER+=$(wl-paste); }
 zle -N paste_from_clipboard
 bindkey -M viins '^P' paste_from_clipboard
-
+bindkey -M viins '^R' history-incremental-search-backward
 export XDG_CURRENT_DESKTOP=sway
 XDG_SESSION_TYPE=wayland
 #eval "$(oh-my-posh init zsh)"
@@ -84,7 +84,7 @@ bindkey -v
 bindkey -M viins '^[[91;5u' vi-cmd-mode
 bindkey -M vicmd '^[[91;5u' vi-cmd-mode
 alias db="dotbare"
-eval "$(starship init zsh)"
+# eval "$(starship init zsh)"
 [ -f "/home/william/.ghcup/env" ] && . "/home/william/.ghcup/env" # ghcup-env
 # fastfetch
 export PATH="$HOME/bin:$PATH"
