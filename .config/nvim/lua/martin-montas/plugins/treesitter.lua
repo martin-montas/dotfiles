@@ -12,7 +12,7 @@ return {
             additional_vim_regex_highlighting = false,
         },
         vim.api.nvim_create_autocmd("FileType", {
-            pattern = { "go", "python", "bash", "cpp", "zig","c"},
+            pattern = { "go", "python", "bash", "cpp", "zig","c", "python"},
             callback = function(args)
                 local ok, err = pcall(vim.treesitter.start, args.buf)
                 if not ok then
