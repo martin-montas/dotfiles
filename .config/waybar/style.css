@@ -62,6 +62,25 @@ window#waybar {
     color: #C0C0C0;
 }
 
+#battery.warning {
+    color: #ffcc00;
+}
+
+#battery.critical {
+    color: #ff0000;
+}
+
+#custom-media {
+    background: rgba(0, 0, 0, 0.50);
+    color: #C0C0C0;
+    border-radius: 8px;
+    padding: 3px;
+    margin: 5px;
+
+}
+
+
+
 #tray {
     color: #C0C0C0;
 }
