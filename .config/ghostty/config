@@ -5,7 +5,7 @@ font-size = 16
 font-style = Regular
 
 # ghostty +list-themes to change theme
-theme = Brogrammer
+theme = Catppuccin Macchiato
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block

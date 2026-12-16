@@ -240,3 +240,20 @@ exec waybar
 exec flatpak run org.mozilla.vpn
 
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP SWAY
+
+
+# SwayFX effects
+
+# Window blur
+blur enable
+blur_xray disable
+blur_passes 2
+blur_radius 5
+
+# Rounded corners
+corner_radius 10
+
+# Shadows
+shadows enable
+shadow_blur_radius 20
+shadow_color #0000007F
