@@ -34,8 +34,8 @@
     },
 
     "clock": {
-        "format": "  {:%H:%M    %a %d %b}",
-        "tooltip": true
+        "format": "{:%I:%M:%S %p}",
+        "tooltip": false
     },
 
     "cpu": {
@@ -63,23 +63,28 @@
         "format-disconnected": "󰖪  Disconnected"
     },
 
-    "battery": {
-        "format": "{icon}  {capacity}%",
-        "format-charging": "󰂄  {capacity}%",
-        "format-icons": [
-            "󰂎",
-            "󰁺",
-            "󰁻",
-            "󰁼",
-            "󰁽",
-            "󰁾",
-            "󰁿",
-            "󰂀",
-            "󰂁",
-            "󰂂",
-            "󰁹"
-        ]
+"battery": {
+    "interval": 5,
+    "states": {
+        "warning": 30,
+        "critical": 15
     },
+    "format": "{icon} {capacity}%",
+    "format-warning": "󰂃 {capacity}%",
+    "format-critical": "󰁺 {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-icons": [
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂"
+    ]
+},
 
     "custom/media": {
         "format": "  {}",
