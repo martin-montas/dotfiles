@@ -2,7 +2,8 @@
 {
     "layer": "top",
     "position": "top",
-    "height": 34,
+    "height": 40,
+    "spacing": 10,
 
     "modules-left": [
         "sway/workspaces",
