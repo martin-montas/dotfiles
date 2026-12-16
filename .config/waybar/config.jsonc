@@ -1,0 +1,81 @@
+
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+
+    "modules-left": [
+        "sway/workspaces",
+        "sway/mode"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "cpu",
+        "temperature",
+        "pulseaudio",
+        "network",
+        "battery",
+        "tray"
+    ],
+
+    "sway/workspaces": {
+        "format": "{name}",
+        "disable-scroll": false
+    },
+
+    "sway/mode": {
+        "format": " {mode}"
+    },
+
+    "clock": {
+        "format": "  {:%H:%M    %a %d %b}",
+        "tooltip": true
+    },
+
+    "cpu": {
+        "format": "  {usage}%",
+        "tooltip": true
+    },
+
+    "temperature": {
+        "format": "  {temperatureC}°C",
+        "critical-threshold": 80,
+        "format-critical": "  {temperatureC}°C"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "󰖁  Muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        }
+    },
+
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "󰈀  Connected",
+        "format-disconnected": "󰖪  Disconnected"
+    },
+
+    "battery": {
+        "format": "{icon}  {capacity}%",
+        "format-charging": "󰂄  {capacity}%",
+        "format-icons": [
+            "󰂎",
+            "󰁺",
+            "󰁻",
+            "󰁼",
+            "󰁽",
+            "󰁾",
+            "󰁿",
+            "󰂀",
+            "󰂁",
+            "󰂂",
+            "󰁹"
+        ]
+    }
+}

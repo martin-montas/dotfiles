@@ -1,14 +1,14 @@
 gtk-single-instance = true
 
 font-family = SauceCodePro Nerd Font Mono
-font-size = 12
+font-size = 16
 font-style = Regular
 
 # ghostty +list-themes to change theme
-theme = Afterglow
+theme = Brogrammer
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block
-# background-opacity = 1.0
+background-opacity = 0.9
 # foreground = #00AA00
-command = tmux  
+command = tmux new-session -A -s main

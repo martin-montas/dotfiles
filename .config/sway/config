@@ -204,25 +204,23 @@ mode "resize" {
 
 bindsym $mod+r mode "resize"
 
-bar {
-        position bottom
-        status_command i3status
-        tray_output primary
-        
-}
+# bar {
+#         position bottom
+#         status_command i3status
+#         tray_output primary
+#         
+# }
 
 # gaps
-gaps inner 18px
-# set $opacity 0.9
+gaps inner 15
+gaps inner 15
+
+set $opacity 0.9
 for_window [class=".*"] opacity $opacity
 for_window [app_id=".*"] opacity $opacity
 
-# gaps
-gaps inner 0px
 
 # blur enable
-# blur_passes 3
-# blur_radius 3
 input "type:keyboard" {
     repeat_rate 50
     repeat_delay 325
@@ -230,11 +228,14 @@ input "type:keyboard" {
 # finds out, if available)
 client.focused          #285577 #285577 #ffffff #2e3436 #285577
 
-output * bg /home/william/personal/red-mountain.jpg fill
-default_border pixel 0
+output * bg /home/william/personal/Clouds.jpg fill
+
+default_border pixel 3
+
 exec_always --no-startup-id dbus-launch --sh-syntax
 
 exec_always mako
+exec waybar
 
 exec flatpak run org.mozilla.vpn
 
