@@ -1,11 +1,11 @@
 gtk-single-instance = true
 
-font-family = SauceCodePro Nerd Font Mono
+font-family = Inconsolata
 font-size = 16
 font-style = Regular
 
 # ghostty +list-themes to change theme
-theme = TokyoNight Night
+theme = Afterglow
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block
