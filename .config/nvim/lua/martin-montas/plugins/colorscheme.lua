@@ -13,7 +13,7 @@
 return{ 
     "blazkowolf/gruber-darker.nvim" ,
      config = function()
-         vim.cmd.colorscheme('gruber-darker')
+         vim.cmd.colorscheme('evening')
          --vim.api.nvim_command("hi Comment guifg=#664433")
          --vim.api.nvim_command("hi Normal ctermbg=black ctermfg=gray")
      end
