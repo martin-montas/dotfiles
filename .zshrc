@@ -34,16 +34,15 @@ export SDL_VIDEODRIVER=wayland
 export LS_COLORS="di=94"
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 # ZSH_THEME="rixius"
-ZSH_THEME="dallas"
+# ZSH_THEME="dallas"
 
 
-plugins=(git systemd ufw ansible)
+plugins=(git systemd ufw ansible zoxide )
 
 source $ZSH/oh-my-zsh.sh
 #ZSH_THEME="afowler"
 
-
-plugins=(git systemd ufw ansible zoxide)
+PROMPT='>_ %n %~ '
 
 source $ZSH/oh-my-zsh.sh
 source ~/.dotbare/dotbare.plugin.zsh
@@ -60,7 +59,6 @@ alias vim='nvim'
 alias v='nvim'
 alias vi='nvim'
 alias ts='tailscale'
-alias code='zed'
 alias tm='tmux'
 
 alias ts='tailscale'
@@ -69,16 +67,13 @@ alias l='eza --icons -la'    # show hidden files
 alias ls='eza --icons'    # show hidden files
 alias lt='eza -T --icons'                               # tree view
 alias dotbare="$HOME/.dotbare/dotbare"
-
 fn() { ${EDITOR:-nvim} $(rg -n '.*' "$HOME/personal/slipbox" | fzf --layout=reverse --height 50% --ansi | sed -E 's/(.*):([]+):.*/\1 +\2/g'); }
-
 alias gs='git status'
-
 alias db='dotbare'
 
 paste_from_clipboard() { LBUFFER+=$(wl-paste); }
 zle -N paste_from_clipboard
-bindkey -M viins '^P' paste_from_clipboard
+bindkey -M viins '^O' paste_from_clipboard
 bindkey -M viins '^R' history-incremental-search-backward
 export XDG_CURRENT_DESKTOP=sway
 XDG_SESSION_TYPE=wayland
@@ -103,7 +98,8 @@ bindkey -M vicmd '^[[91;5u' vi-cmd-mode
 alias db="dotbare"
 # eval "$(starship init zsh)"
 [ -f "/home/william/.ghcup/env" ] && . "/home/william/.ghcup/env" # ghcup-env
-fastfetch
+# fastfetch
 export PATH="$HOME/bin:$PATH"
 
 alias r2="TERM=xterm-256color r2"
+eval "$(iris init zsh)"

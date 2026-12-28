@@ -74,3 +74,7 @@ alias db="dotbare"
 fastfetch
 export PATH="$HOME/bin:$PATH"
 
+
+. "$HOME/.atuin/bin/env"
+
+eval "$(atuin init bash)"

@@ -12,7 +12,30 @@ return {
             local dapui = require("dapui")
 
             -- UI setup
-            dapui.setup()
+            dapui.setup(
+                {
+                    layouts = {
+                        {
+                            elements = {
+                                "scopes",
+                                "breakpoints",
+                                "stacks",
+                                "watches",
+                            },
+                            size = 50, -- Width of left panel
+                            position = "left",
+                        },
+                        {
+                            elements = {
+                                "repl",
+                                "console",
+                            },
+                            size = 15, -- Height of bottom panel
+                            position = "bottom",
+                        },
+                    },
+                }
+            )
 
             -- LLDB setup
             require("dap-lldb").setup()

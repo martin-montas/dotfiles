@@ -2,13 +2,14 @@ gtk-single-instance = true
 
 font-family = Inconsolata
 font-size = 16
-font-style = Regular
+font-style = ExtraLight,Regular
 
 # ghostty +list-themes to change theme
-theme = Afterglow
+theme = Forest Blue
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block
 background-opacity = 0.9
 # foreground = #00AA00
+# background = #000000
 command = tmux new-session -A -s main

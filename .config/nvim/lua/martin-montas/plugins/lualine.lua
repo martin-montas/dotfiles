@@ -43,60 +43,60 @@ local custom_theme = {
 
 return 
 {
-    "nvim-lualine/lualine.nvim",
-    dependencies = {
-        "nvim-tree/nvim-web-devicons",
-    },
-    config = function()
-        require("lualine").setup({
-
-            options = {
-                theme = custom_theme,
-                globalstatus = true,
-                section_separators = "",
-                component_separators = "",
-                disabled_filetypes = {
-                    statusline = {},
-                },
-            },
-
-            sections = {
-                lualine_a = {
-                },
-
-                lualine_b = {
-                    "branch",
-                    "diff",
-                },
-
-                lualine_c = {
-                    {
-                        "filename",
-                        path = 2,
-                        shorting_target = 0,
-                        file_status = true,
-                        fmt = function(str)
-                            return str
-                        end,
-                        color = {
-                            fg = "#90AB94",
-                            bg = "#232B33",
-                        },
-                    },
-                },
-                lualine_x = {
-                    "diagnostics",
-                    "filetype",
-                },
-
-                lualine_y = {
-                },
-
-                lualine_z = {
-                    "location",
-                },
-            },
-        })
-    end,
+     "nvim-lualine/lualine.nvim",
+     dependencies = {
+         "nvim-tree/nvim-web-devicons",
+     },
+     config = function()
+         require("lualine").setup({
+ 
+             options = {
+                 theme = custom_theme,
+                 globalstatus = true,
+                 section_separators = "",
+                 component_separators = "",
+                 disabled_filetypes = {
+                     statusline = {},
+                 },
+             },
+ 
+             sections = {
+                 lualine_a = {
+                 },
+ 
+                 lualine_b = {
+                     "branch",
+                     "diff",
+                 },
+ 
+                 lualine_c = {
+                     {
+                         "filename",
+                         path = 2,
+                         shorting_target = 0,
+                         file_status = true,
+                         fmt = function(str)
+                             return str
+                         end,
+                         color = {
+                             fg = "#90AB94",
+                             bg = "#232B33",
+                         },
+                     },
+                 },
+                 lualine_x = {
+                     "diagnostics",
+                     "filetype",
+                 },
+ 
+                 lualine_y = {
+                 },
+ 
+                 lualine_z = {
+                     "location",
+                 },
+             },
+         })
+     end,
 }
 

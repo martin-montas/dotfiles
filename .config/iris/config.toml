@@ -1,0 +1,44 @@
+# ~/.config/iris/config.toml
+# iris configuration file
+
+[core]
+version = 1
+shell = ""
+shell-login = false
+mode = "last"
+debug = false
+expand-alias = true
+auto-execute = false
+auto-close = false
+spec-in-history = true
+navigate-closed = "history"
+
+[ui]
+style = "modern"
+nerd-fonts = true
+hidden-files = false
+ghost-text = 1
+max-suggestions = 100
+max-height = 6
+max-width = 0
+
+[git]
+filter-active-branch = true
+deduplicate-branches = true
+
+[updater]
+check-on-startup = true
+channel = "stable"
+check-interval = "24h"
+auto-update = 0
+
+[zoxide]
+extend-cd = true
+
+[keybindings]
+toggle-mode = "ctrl+r"
+toggle-menu = "shift+tab"
+select = "tab"
+navigate-up = "ctrl+p"
+navigate-down = "ctrl+n"
+navigate-right = "right"
