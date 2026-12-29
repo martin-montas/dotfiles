@@ -42,7 +42,7 @@ plugins=(git systemd ufw ansible zoxide )
 source $ZSH/oh-my-zsh.sh
 #ZSH_THEME="afowler"
 
-PROMPT='>_ %n %~ '
+PROMPT='>_ 💻🌐︎ %n %~ '
 
 source $ZSH/oh-my-zsh.sh
 source ~/.dotbare/dotbare.plugin.zsh
