@@ -204,12 +204,11 @@ mode "resize" {
 
 bindsym $mod+r mode "resize"
 
-bar {
-        position bottom
-        status_command i3status
-        tray_output primary
-        
-}
+# bar {
+#         position bottom
+#         status_command i3status
+#         tray_output primary
+# }
 
 # gaps
 gaps inner 15
@@ -228,14 +227,14 @@ input "type:keyboard" {
 # finds out, if available)
 client.focused          #285577 #285577 #ffffff #2e3436 #285577
 
-# output * bg /home/william/personal/Clouds.jpg fill
+output * bg /home/william/personal/Clouds.jpg  fill
 
 # default_border pixel 3
 
 exec_always --no-startup-id dbus-launch --sh-syntax
 
 exec_always mako
-# exec waybar
+exec waybar
 
 exec flatpak run org.mozilla.vpn
 

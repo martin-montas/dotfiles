@@ -103,3 +103,5 @@ export PATH="$HOME/bin:$PATH"
 
 alias r2="TERM=xterm-256color r2"
 eval "$(iris init zsh)"
+# Reduce delay when entering vi normal mode
+export KEYTIMEOUT=5
