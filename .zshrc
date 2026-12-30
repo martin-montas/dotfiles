@@ -5,6 +5,7 @@ export PATH=$HOME/.cargo/bin:$PATH
 export GOPATH=~/go/
 export PATH=$PATH:$GOPATH/bin
 export PATH=$PATH:~/.dotbare
+export KEYTIMEOUT=5
 
 # colorized man pages
 export LESS_TERMCAP_mb=$'\e[1;31m'
@@ -37,19 +38,21 @@ export LS_COLORS="di=94"
 # ZSH_THEME="dallas"
 
 
-plugins=(git systemd ufw ansible zoxide )
+eval "$(zoxide init zsh)"
+plugins=( git systemd ufw ansible zoxide )
 
 source $ZSH/oh-my-zsh.sh
 #ZSH_THEME="afowler"
 
 PROMPT='>_ 💻🌐︎ %n %~ '
 
-source $ZSH/oh-my-zsh.sh
+bindkey -v
+KEYTIMEOUT=5
 source ~/.dotbare/dotbare.plugin.zsh
 # Initialize zoxide for Zsh
-eval "$(zoxide init zsh)"
 # User configuration
-
+ZSH_AUTOSUGGEST_STRATEGY=(history)
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=8"
 
 # the 2 are for ghostty
 export XDG_RUNTIME_DIR="/run/user/$(id -u)"
@@ -73,6 +76,7 @@ alias db='dotbare'
 
 paste_from_clipboard() { LBUFFER+=$(wl-paste); }
 zle -N paste_from_clipboard
+bindkey -M viins '^[' vi-cmd-mode
 bindkey -M viins '^O' paste_from_clipboard
 bindkey -M viins '^R' history-incremental-search-backward
 export XDG_CURRENT_DESKTOP=sway
@@ -80,7 +84,6 @@ XDG_SESSION_TYPE=wayland
 #eval "$(oh-my-posh init zsh)"
 #eval "$(oh-my-posh init zsh --config ~/.cache/oh-my-posh/themes/cinnamon.omp.json)"
 # export LS_COLORS="di=38;2;135;206;250"
-bindkey '^[' vi-cmd-mode
 export DOTBARE_DIR="$HOME/.dotfiles.git"
 export DOTBARE_TREE="$HOME"
 export DOTBARE_DIR="$HOME/.cfg"
@@ -90,11 +93,7 @@ export DOTBARE_TREE="$HOME"
 source ~/.dotbare/dotbare.plugin.zsh
 alias dotbare='git --git-dir=$DOTBARE_DIR --work-tree=$DOTBARE_TREE'
 
-bindkey -v
 
-# Ctrl+[ in Ghostty: switch to Vim command mode
-bindkey -M viins '^[[91;5u' vi-cmd-mode
-bindkey -M vicmd '^[[91;5u' vi-cmd-mode
 alias db="dotbare"
 # eval "$(starship init zsh)"
 [ -f "/home/william/.ghcup/env" ] && . "/home/william/.ghcup/env" # ghcup-env
@@ -102,6 +101,12 @@ alias db="dotbare"
 export PATH="$HOME/bin:$PATH"
 
 alias r2="TERM=xterm-256color r2"
-eval "$(iris init zsh)"
-# Reduce delay when entering vi normal mode
-export KEYTIMEOUT=5
+bindkey -M viins '^[' vi-cmd-mode
+
+# Autosuggestions (inline history)
+ZSH_AUTOSUGGEST_STRATEGY=(history)
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=8"
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+
+# Syntax highlighting
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

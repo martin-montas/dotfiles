@@ -38,7 +38,7 @@ extend-cd = true
 [keybindings]
 toggle-mode = "ctrl+r"
 toggle-menu = "shift+tab"
-select = "tab"
+select = "ctrl+space"
 navigate-up = "ctrl+p"
 navigate-down = "ctrl+n"
 navigate-right = "right"

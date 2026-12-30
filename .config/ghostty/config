@@ -5,11 +5,11 @@ font-size = 16
 font-style = ExtraLight,Regular
 
 # ghostty +list-themes to change theme
-theme = Forest Blue
+theme = Aardvark Ink
 shell-integration-features = no-cursor
 term = xterm-256color
 cursor-style = block
-background-opacity = 0.9
+background-opacity = 1.0
 # foreground = #00AA00
 # background = #000000
 command = tmux new-session -A -s main
