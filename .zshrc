@@ -103,10 +103,3 @@ export PATH="$HOME/bin:$PATH"
 alias r2="TERM=xterm-256color r2"
 bindkey -M viins '^[' vi-cmd-mode
 
-# Autosuggestions (inline history)
-ZSH_AUTOSUGGEST_STRATEGY=(history)
-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=8"
-source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
-
-# Syntax highlighting
-source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
