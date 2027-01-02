@@ -211,13 +211,14 @@ bindsym $mod+r mode "resize"
 # }
 
 # gaps
-gaps inner 15
-gaps inner 15
+# gaps inner 15
+# gaps inner 15
 
-set $opacity 0.9
-for_window [class=".*"] opacity $opacity
-for_window [app_id=".*"] opacity $opacity
-
+# set $opacity 0.9
+for_window [class=".*"] opacity 1.0
+for_window [app_id=".*"] opacity 1.0
+default_border pixel 2
+default_floating_border pixel 2
 
 # blur enable
 input "type:keyboard" {

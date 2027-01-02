@@ -4,7 +4,7 @@ return{
     priority = 1000,
      config = function()
          -- vim.cmd.colorscheme('sunset_cloud')
-         vim.cmd.colorscheme('sorbet')
+         vim.cmd.colorscheme('zaibatsu')
          --vim.api.nvim_command("hi Comment guifg=#664433")
          --vim.api.nvim_command("hi Normal ctermbg=black ctermfg=gray")
      end
